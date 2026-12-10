@@ -3,7 +3,7 @@
 Data scientist finishing an **MS in Data Science at the University of Michigan–Dearborn** (GPA 3.93, Dec 2026).
 I build ML and LLM systems end to end and measure whether they actually work.
 
-🔭 **Open to:** full-time Data Scientist, ML Engineer and AI/GenAI Engineer roles (2027)
+🔭 **Open to:** full-time Data Scientist, ML Engineer and AI/GenAI Engineer roles (2027)  
 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/osbhosale/) · omkarshivbhosale@gmail.com
 
 ### Featured projects
